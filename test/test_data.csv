@@ -1,0 +1,3 @@
+source,source_id,date_heure,auteur_pseudonyme,contenu_brut,contenu_nettoye,type_interaction,metadata,sentiment,sentiment_score,emotion,categorie,score_risque,traite_nlp
+Instagram,inst_123,2026-03-13 10:00:00+00,User_Test1,"Had l'offre wa3ra bzaf","offre wa3ra",Commentaire,"{""likes"": 15}",Positif,0.85,Joie,Promotion,10,True
+Facebook,fb_456,2026-03-13 10:30:00+00,User_Test2,"Ma wsaltni tal 7aja !","pas reçu",Message,"{""partages"": 2}",Négatif,-0.92,Colère,Logistique,85,True
