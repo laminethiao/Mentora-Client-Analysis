@@ -1,0 +1,8 @@
+# Ignorer les poids/fichiers de modèles NLP
+*.h5
+*.pth
+*.pt
+*.bin
+*.onnx
+*.safetensors
+*.pkl

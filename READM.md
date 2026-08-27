@@ -62,3 +62,30 @@ Projet réalisé en collaboration avec Mentora Groupe
    git commit -m "Finalisation du projet Mentora 360 : ajouts des sous-dossiers, dashboard Power BI, scripts NLP, rapport PFE et README"
 
    git push origin main
+
+
+
+
+
+   ---
+
+## 🤖 Modèles NLP & Performances
+
+Dans le cadre de ce projet, deux modèles NLP ont été développés et entraînés pour analyser les interactions clients :
+
+1. **Modèle d'Analyse de Sentiments :** Classification des retours utilisateurs (Positif, Négatif, Neutre,bug).
+2. **Modèle de Détection des Émotions :** Identification des émotions clés (Joie, Colère, Frustration, Tristesse, etc.) pour le scoring de risque.
+
+### 📊 Métriques & Évaluation
+Le fichier CSV contenant l'ensemble des métriques d'évaluation des modèles (Accuracy, Precision, Recall, F1-Score) est disponible dans le dossier `NLP/` du dépôt :
+* 📄 [`NLP/metrics_evaluation.csv`](./NLP/) *(Remplacer si le nom du fichier diffère)*
+
+### 📦 Téléchargement des Modèles Entraînés
+En raison de la limite de taille imposée par GitHub (> 100 Mo), les poids complets des deux modèles (`Sentiment` & `Emotion`) ont été compressés et hébergés sur Google Drive :
+
+👉 **[📥 Télécharger l'archive des Modèles NLP (ZIP)](https://drive.google.com/file/d/1gce6KaVDasHo7xJeUVLM7r4BmJO_hsSx/view?usp=sharing)**
+
+> **Instructions d'installation :**
+> 1. Téléchargez l'archive `.zip` via le lien ci-dessus.
+> 2. Décompressez son contenu directement dans le dossier `NLP/` à la racine du projet.
+> 3. Exécutez le script ou notebook de prédiction pour utiliser les modèles entraînés en local.
