@@ -6,3 +6,4 @@
 *.onnx
 *.safetensors
 *.pkl
+*.zip
