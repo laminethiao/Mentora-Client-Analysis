@@ -78,7 +78,7 @@ Dans le cadre de ce projet, deux modèles NLP ont été développés et entraîn
 
 ### 📊 Métriques & Évaluation
 Le fichier CSV contenant l'ensemble des métriques d'évaluation des modèles (Accuracy, Precision, Recall, F1-Score) est disponible dans le dossier `NLP/` du dépôt :
-* 📄 [`NLP/metrics_evaluation.csv`](./NLP/) *(Remplacer si le nom du fichier diffère)*
+* 📄 [`NLP/metrics_evaluation.csv`](./NLP/) 
 
 ### 📦 Téléchargement des Modèles Entraînés
 En raison de la limite de taille imposée par GitHub (> 100 Mo), les poids complets des deux modèles (`Sentiment` & `Emotion`) ont été compressés et hébergés sur Google Drive :
